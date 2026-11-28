@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0F294A">
+  <meta name="description" content="offON media client growth reports">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.svg" type="image/svg+xml">
+  <title>offON media — Client Growth Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="offON media home">
+      <span class="brand-word"><span>off</span><b class="bolt-mark">⚡</b><strong>ON</strong></span>
+      <span class="brand-sub">media</span>
+    </a>
+    <nav><a href="#services">Services</a><a href="#about">About</a><button class="nav-login" id="installApp">Install App ↓</button><button class="nav-login" id="openLogin">Client Login <span>↗</span></button></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DIGITAL GROWTH PARTNER</div>
+        <h1>Turn your business<br> <em>ON.</em> Online.</h1>
+        <p>We help local shops, clinics and businesses grow their digital presence — from Google Maps to WhatsApp and beyond.</p>
+        <div class="hero-actions"><button class="primary" id="heroLogin">Open Client Portal <span>→</span></button><a class="text-link" href="#services">Explore services <span>↓</span></a></div>
+        <div class="trust-line"><span class="mini-bolt">⚡</span> Turning Offline Businesses ON.</div>
+      </div>
+      <div class="hero-art" aria-label="Digital growth dashboard illustration">
+        <div class="glow"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="growth-card">
+          <div class="card-head"><span class="dot-orange"></span><span>YOUR BUSINESS GROWTH</span><span class="tiny-menu">•••</span></div>
+          <div class="metric-row"><div><small>Reach this month</small><strong>24.8K</strong><span class="positive">↗ 18.6%</span></div><div class="mini-chart"><i style="height:25%"></i><i style="height:42%"></i><i style="height:34%"></i><i style="height:61%"></i><i style="height:49%"></i><i style="height:77%"></i><i style="height:100%"></i></div></div>
+          <div class="card-divider"></div><div class="small-stat"><span>New enquiries</span><b>+126 <span class="positive">↑</span></b></div><div class="small-stat"><span>Profile visits</span><b>3,420</b></div>
+          <div class="card-bottom"><span class="bolt-circle">⚡</span><span>Powered by <b>offON media</b></span><span class="live">LIVE REPORT</span></div>
+        </div>
+        <div class="floating-tag tag-top"><span>↗</span> Business is growing</div><div class="floating-tag tag-bottom"><span class="tag-icon">◎</span> Digital presence <b>ON</b></div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-kicker">WHAT WE SWITCH ON</div><div class="section-heading"><h2>Your business.<br><span>More visible.</span></h2><p>Practical digital services that help customers find you, contact you and choose you.</p></div>
+      <div class="service-grid">
+        <article class="service"><div class="service-icon">⌖</div><h3>Google Maps Setup</h3><p>Get found locally with a well-managed business profile.</p><span class="service-num">01</span></article>
+        <article class="service"><div class="service-icon">◉</div><h3>WhatsApp Business</h3><p>Make it easy for customers to connect and enquire.</p><span class="service-num">02</span></article>
+        <article class="service"><div class="service-icon">⌘</div><h3>Web & Digital Presence</h3><p>Build a clear, professional online home for your business.</p><span class="service-num">03</span></article>
+      </div>
+    </section>
+
+    <section class="portal-promo" id="about"><div><div class="section-kicker light-kicker">CLIENT GROWTH PORTAL</div><h2>Your progress,<br><span>in one place.</span></h2><p>Check your performance reports whenever you need them. Daily, weekly and monthly insights — made simple.</p></div><button class="primary light-button" id="promoLogin">Client Login <span>→</span></button><div class="promo-bolt">⚡</div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-word"><span>off</span><b class="bolt-mark">⚡</b><strong>ON</strong></span><span class="brand-sub">media</span></a><span>Turning Offline Businesses ON.</span><span>© <span id="year"></span> offON media</span></footer>
+
+  <div class="modal-backdrop" id="loginModal" hidden>
+    <section class="login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="close-modal" id="closeLogin" aria-label="Close">×</button>
+      <div class="modal-brand"><span class="bolt-circle">⚡</span><span>offON <small>media</small></span></div>
+      <div id="phoneStep"><div class="section-kicker">CLIENT ACCESS</div><h2 id="loginTitle">Welcome back.</h2><p>Enter your registered mobile number to view your growth report.</p>
+        <label for="phone">Mobile number</label><div class="phone-input"><span>🇮🇳 +91</span><input id="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national"></div>
+        <button class="primary full" id="sendOtp">View My Growth Report <span>→</span></button><div class="fineprint">Enter the mobile number registered with offON media.</div>
+      </div>
+      <div class="login-error" id="loginError" role="alert"></div>
+    </section>
+  </div>
+
+  <section class="dashboard" id="dashboard" hidden>
+    <div class="dash-top"><div><div class="section-kicker">CLIENT PORTAL</div><h2>Welcome, <span id="clientName">Client</span></h2><p>Your business performance at a glance.</p></div><div class="dash-actions"><button class="logout" id="installDash">Install App ↓</button><button class="logout" id="logout">Log out ↗</button></div></div>
+    <div class="dash-controls"><div class="range-tabs" role="group" aria-label="Report period"><button class="active" data-range="daily">Daily</button><button data-range="weekly">Weekly</button><button data-range="monthly">Monthly</button></div><span class="report-date" id="reportDate"></span></div>
+    <div class="metric-grid"><article class="dash-metric"><span>Reach</span><strong id="reachVal">1,240</strong><small class="positive">↗ <span id="reachGrowth">12.4%</span> vs previous period</small></article><article class="dash-metric"><span>Enquiries</span><strong id="leadVal">38</strong><small class="positive">↗ <span id="leadGrowth">8.2%</span> vs previous period</small></article><article class="dash-metric"><span>Calls</span><strong id="callVal">21</strong><small class="positive">↗ <span id="callGrowth">6.1%</span> vs previous period</small></article><article class="dash-metric"><span>Profile visits</span><strong id="visitVal">462</strong><small class="positive">↗ <span id="visitGrowth">15.8%</span> vs previous period</small></article></div>
+    <div class="report-grid"><article class="report-card"><div class="report-title"><div><h3>Performance overview</h3><p>Activity across your selected period</p></div><span class="report-chip">Growth</span></div><div class="chart" id="chart"><div class="chart-grid"><span>100%</span><span>75%</span><span>50%</span><span>25%</span><span>0</span></div><div class="chart-bars" id="chartBars"></div></div><div class="chart-legend"><span><i></i> Reach</span><span><i class="legend-orange"></i> Enquiries</span></div></article>
+    <article class="report-card source-card"><div class="report-title"><div><h3>Where customers find you</h3><p>Channel breakdown</p></div></div><div class="source-list"><div class="source-row"><span class="source-symbol maps">⌖</span><div class="source-info"><div><b>Google Maps</b><span id="mapsPct">48%</span></div><div class="progress"><i style="width:48%"></i></div></div></div><div class="source-row"><span class="source-symbol whatsapp">◉</span><div class="source-info"><div><b>WhatsApp</b><span id="waPct">32%</span></div><div class="progress orange"><i style="width:32%"></i></div></div></div><div class="source-row"><span class="source-symbol web">⌘</span><div class="source-info"><div><b>Website</b><span id="webPct">20%</span></div><div class="progress blue"><i style="width:20%"></i></div></div></div></div><div class="source-note"><span>⚡</span> Keep your business switched ON.</div></article></div>
+    <div class="data-notice" id="dataNotice"><span>ⓘ</span><div><b>Live client report</b><p>Report data is loaded for the registered mobile number.</p></div></div>
+  </section>
+
+  <div class="install-toast" id="installToast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
